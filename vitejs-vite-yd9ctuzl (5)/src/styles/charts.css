@@ -1,0 +1,34 @@
+.chart-card{
+
+  margin-top:25px;
+}
+
+.chart-header{
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  margin-bottom:20px;
+}
+
+.chart-header h3{
+
+  font-size:22px;
+}
+
+.chart-header p{
+
+  color:#64748b;
+
+  margin-top:5px;
+}
+
+.chart-body{
+
+  width:100%;
+
+  height:350px;
+}

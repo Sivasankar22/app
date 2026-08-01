@@ -1,0 +1,69 @@
+/* ==========================================
+Reset
+========================================== */
+
+*{
+
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  
+  }
+  
+  html{
+  
+  scroll-behavior:smooth;
+  
+  }
+  
+  body{
+  
+  font-family:"Inter",sans-serif;
+  
+  background:var(--background);
+  
+  color:var(--text);
+  
+  transition:
+  
+  background var(--transition),
+  color var(--transition);
+  
+  min-height:100vh;
+  
+  }
+  
+  /* Smooth Theme */
+  
+  body,
+  button,
+  input,
+  select,
+  textarea,
+  .card,
+  .summary-card{
+  
+  transition:
+  
+  background var(--transition),
+  color var(--transition),
+  border-color var(--transition),
+  box-shadow var(--transition);
+  
+  }
+  
+  a{
+  
+  text-decoration:none;
+  
+  color:inherit;
+  
+  }
+  
+  img{
+  
+  display:block;
+  
+  max-width:100%;
+  
+  }

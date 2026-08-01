@@ -1,0 +1,35 @@
+.app{
+
+  min-height:100vh;
+  
+  }
+  
+  .container{
+  
+  max-width:1400px;
+  
+  margin:auto;
+  
+  padding:40px 28px;
+  
+  }
+  
+  section{
+  
+  margin-bottom:32px;
+  
+  }
+  
+  .card{
+  
+  background:var(--surface);
+  
+  border:1px solid var(--border);
+  
+  border-radius:var(--radius);
+  
+  box-shadow:var(--shadow);
+  
+  padding:28px;
+  
+  }

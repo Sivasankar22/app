@@ -1,0 +1,28 @@
+@import "./styles/theme.css";
+
+@import "./styles/base.css";
+@import "./styles/layout.css";
+@import "./styles/header.css";
+@import "./styles/dashboard.css";
+@import "./styles/summary.css";
+@import "./styles/form.css";
+@import "./styles/table.css";
+@import "./styles/button.css";
+@import "./styles/animation.css";
+@import "./styles/responsive.css";
+
+@import "./styles/variables.css";
+@import "./styles/reset.css";
+@import "./styles/layout.css";
+@import "./styles/typography.css";
+@import "./styles/animations.css";
+@import "./styles/salary.css";
+
+@import "./styles/header.css";
+@import "./styles/dashboard.css";
+@import "./styles/summary.css";
+@import "./styles/finance.css";
+@import "./styles/form.css";
+@import "./styles/table.css";
+@import "./styles/buttons.css";
+@import "./styles/responsive.css";

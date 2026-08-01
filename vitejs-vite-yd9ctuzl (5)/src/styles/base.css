@@ -1,0 +1,55 @@
+/* ==========================
+   Global Reset
+========================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ==========================
+   Body
+========================== */
+
+body {
+  font-family: "Inter", sans-serif;
+  color: var(--text);
+
+  background:
+    radial-gradient(circle at top left,
+      rgba(99,102,241,.12),
+      transparent 35%),
+
+    radial-gradient(circle at bottom right,
+      rgba(59,130,246,.10),
+      transparent 35%),
+
+    var(--background);
+
+  min-height: 100vh;
+
+  transition:
+    background .4s ease,
+    color .3s ease;
+}
+
+/* Smooth theme transition */
+
+body,
+.card,
+.summary-card,
+.finance-overview,
+button,
+input,
+select,
+textarea,
+table,
+th,
+td {
+  transition:
+    background-color .35s ease,
+    color .35s ease,
+    border-color .35s ease,
+    box-shadow .35s ease;
+}

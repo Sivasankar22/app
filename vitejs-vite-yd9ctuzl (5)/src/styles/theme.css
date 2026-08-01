@@ -1,0 +1,72 @@
+:root {
+  /* Backgrounds */
+  --bg-color: #f4f7fb;
+  --card-bg: #ffffff;
+  --surface-bg: #eef2ff;
+
+  /* Text */
+  --text-color: #0f172a;
+  --text-secondary: #64748b;
+
+  /* Borders */
+  --border-color: #e2e8f0;
+
+  /* Brand */
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+
+  /* Status */
+  --success: #16a34a;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+
+  /* Effects */
+  --shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  --radius: 18px;
+}
+
+[data-theme="dark"] {
+  /* Backgrounds */
+  --bg-color: #0f172a;
+  --card-bg: #1e293b;
+  --surface-bg: #334155;
+
+  /* Text */
+  --text-color: #f8fafc;
+  --text-secondary: #cbd5e1;
+
+  /* Borders */
+  --border-color: #475569;
+
+  /* Brand */
+  --primary: #6366f1;
+  --primary-hover: #818cf8;
+
+  /* Status */
+  --success: #22c55e;
+  --warning: #fbbf24;
+  --danger: #f87171;
+
+  /* Effects */
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  --radius: 18px;
+}
+[data-theme="dark"] body {
+
+  background:
+
+    radial-gradient(
+      circle at top left,
+      rgba(99,102,241,.12),
+      transparent 30%
+    ),
+
+    radial-gradient(
+      circle at bottom right,
+      rgba(59,130,246,.08),
+      transparent 35%
+    ),
+
+    var(--background);
+
+}

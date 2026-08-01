@@ -1,0 +1,172 @@
+/* ==========================================
+   Filters
+========================================== */
+
+.filters{
+  margin-bottom:30px;
+}
+
+/* ==========================================
+   Search
+========================================== */
+
+.search-box{
+
+display:flex;
+
+align-items:center;
+
+gap:14px;
+
+height:58px;
+
+padding:0 20px;
+
+border:1px solid var(--border);
+
+border-radius:18px;
+
+background:var(--surface-alt);
+
+transition:.3s;
+
+margin-bottom:22px;
+
+}
+
+.search-box:focus-within{
+
+border-color:#4f46e5;
+
+box-shadow:
+0 0 0 4px rgba(79,70,229,.12);
+
+}
+
+.search-box svg{
+
+color:#4f46e5;
+
+flex-shrink:0;
+
+}
+
+.search-box input{
+
+flex:1;
+
+border:none;
+
+outline:none;
+
+background:transparent;
+
+font-size:15px;
+
+color:var(--text);
+
+}
+
+.search-box input::placeholder{
+
+color:var(--text-light);
+
+}
+
+/* ==========================================
+   Filter Grid
+========================================== */
+
+.filter-grid{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:18px;
+
+}
+
+.filter-select{
+
+display:flex;
+
+align-items:center;
+
+gap:12px;
+
+height:58px;
+
+padding:0 18px;
+
+border-radius:18px;
+
+border:1px solid var(--border);
+
+background:var(--surface-alt);
+
+transition:.3s;
+
+}
+
+.filter-select:focus-within{
+
+border-color:#4f46e5;
+
+box-shadow:
+0 0 0 4px rgba(79,70,229,.12);
+
+}
+
+.filter-select svg{
+
+color:#4f46e5;
+
+flex-shrink:0;
+
+}
+
+.filter-select select{
+
+flex:1;
+
+height:100%;
+
+border:none;
+
+outline:none;
+
+background:transparent;
+
+color:var(--text);
+
+font-size:15px;
+
+cursor:pointer;
+
+}
+
+/* ==========================================
+   Dark Mode
+========================================== */
+
+[data-theme="dark"] .search-box,
+[data-theme="dark"] .filter-select{
+
+background:var(--surface-alt);
+
+}
+
+/* ==========================================
+   Responsive
+========================================== */
+
+@media(max-width:768px){
+
+.filter-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}

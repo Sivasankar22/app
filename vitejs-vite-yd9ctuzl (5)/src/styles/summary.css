@@ -1,0 +1,293 @@
+/* ==================================================
+   Summary Cards
+================================================== */
+
+.summary-grid{
+
+  display:grid;
+  
+  grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+  
+  gap:24px;
+  
+  margin:30px 0;
+  
+  }
+  
+  .summary-card{
+  
+  position:relative;
+  
+  overflow:hidden;
+  
+  padding:28px;
+  
+  border-radius:24px;
+  
+  background:var(--surface);
+  
+  border:1px solid var(--border);
+  
+  box-shadow:var(--shadow);
+  
+  transition:all .35s ease;
+  
+  }
+  
+  .summary-card:hover{
+  
+  transform:translateY(-10px);
+  
+  box-shadow:var(--shadow-lg);
+  
+  }
+  
+  /* Top Accent */
+  
+  .summary-card::before{
+  
+  content:"";
+  
+  position:absolute;
+  
+  top:0;
+  left:0;
+  
+  width:100%;
+  
+  height:5px;
+  
+  }
+  
+  /* Different Colors */
+  
+  .summary-card.salary::before{
+  
+  background:#22c55e;
+  
+  }
+  
+  .summary-card.expense::before{
+  
+  background:#ef4444;
+  
+  }
+  
+  .summary-card.balance::before{
+  
+  background:#3b82f6;
+  
+  }
+  
+  .summary-card.total::before{
+  
+  background:#f59e0b;
+  
+  }
+  
+  /* Top */
+  
+  .summary-top{
+  
+  display:flex;
+  
+  justify-content:space-between;
+  
+  align-items:center;
+  
+  margin-bottom:24px;
+  
+  }
+  
+  .summary-icon{
+  
+  width:68px;
+  
+  height:68px;
+  
+  display:flex;
+  
+  justify-content:center;
+  
+  align-items:center;
+  
+  border-radius:20px;
+  
+  background:var(--surface-alt);
+  
+  color:var(--primary);
+  
+  transition:.35s;
+  
+  }
+  
+  .summary-card:hover .summary-icon{
+  
+  transform:rotate(-10deg) scale(1.08);
+  
+  }
+  
+  .summary-arrow{
+  
+  opacity:.4;
+  
+  }
+  
+  /* Bottom */
+  
+  .summary-bottom h4{
+  
+  font-size:.95rem;
+  
+  color:var(--text-light);
+  
+  margin-bottom:8px;
+  
+  }
+  
+  .summary-bottom h2{
+  
+  font-size:2rem;
+  
+  font-weight:700;
+  
+  color:var(--text);
+  
+  margin-bottom:8px;
+  
+  }
+  
+  .summary-bottom p{
+  
+  font-size:.9rem;
+  
+  color:var(--text-light);
+  
+  }
+  
+  /* Icon Colors */
+  
+  .salary .summary-icon{
+  
+  background:#dcfce7;
+  
+  color:#16a34a;
+  
+  }
+  
+  .expense .summary-icon{
+  
+  background:#fee2e2;
+  
+  color:#dc2626;
+  
+  }
+  
+  .balance .summary-icon{
+  
+  background:#dbeafe;
+  
+  color:#2563eb;
+  
+  }
+  
+  .total .summary-icon{
+  
+  background:#fef3c7;
+  
+  color:#d97706;
+  
+  }
+  
+  /* ===========================
+  Dark Theme
+  =========================== */
+  
+  [data-theme="dark"] .summary-card{
+  
+  background:var(--surface);
+  
+  border-color:var(--border);
+  
+  }
+  
+  [data-theme="dark"] .salary .summary-icon{
+  
+  background:rgba(34,197,94,.18);
+  
+  }
+  
+  [data-theme="dark"] .expense .summary-icon{
+  
+  background:rgba(239,68,68,.18);
+  
+  }
+  
+  [data-theme="dark"] .balance .summary-icon{
+  
+  background:rgba(59,130,246,.18);
+  
+  }
+  
+  [data-theme="dark"] .total .summary-icon{
+  
+  background:rgba(245,158,11,.18);
+  
+  }
+  
+  /* Mobile */
+  
+  @media(max-width:768px){
+  
+  .summary-card{
+  
+  padding:22px;
+  
+  }
+  
+  .summary-bottom h2{
+  
+  font-size:1.6rem;
+  
+  }
+  
+  .summary-icon{
+  
+  width:60px;
+  
+  height:60px;
+  
+  }
+  
+  }
+  /* Today's Expense */
+
+.summary-card.today::before {
+  background: #8b5cf6;
+}
+
+.today .summary-icon {
+  background: #ede9fe;
+  color: #7c3aed;
+}
+
+/* Transactions */
+
+.summary-card.transactions::before {
+  background: #06b6d4;
+}
+
+.transactions .summary-icon {
+  background: #cffafe;
+  color: #0891b2;
+}
+
+/* Dark Theme */
+
+[data-theme="dark"] .today .summary-icon {
+  background: rgba(139, 92, 246, 0.18);
+}
+
+[data-theme="dark"] .transactions .summary-icon {
+  background: rgba(6, 182, 212, 0.18);
+}

@@ -1,0 +1,135 @@
+/* ===========================
+   Google Font
+=========================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap");
+
+/* ===========================
+   Reset
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:"Inter",sans-serif;
+
+    background:
+        linear-gradient(
+            180deg,
+            #f8fafc 0%,
+            #f3f6fb 40%,
+            #eef4fb 100%
+        );
+
+    color:#0f172a;
+
+    min-height:100vh;
+
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+
+}
+
+/* ===========================
+   Scrollbar
+=========================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#edf2f7;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#6366f1;
+    border-radius:50px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#4f46e5;
+}
+
+/* ===========================
+   Layout
+=========================== */
+
+.app{
+
+    min-height:100vh;
+
+}
+
+.container{
+
+    width:100%;
+
+    max-width:1280px;
+
+    margin:auto;
+
+    padding:32px;
+
+}
+
+/* ===========================
+   Section Spacing
+=========================== */
+
+section{
+
+    margin-bottom:42px;
+
+}
+
+/* ===========================
+   Animations
+=========================== */
+
+.fade-up{
+
+    animation:fadeUp .45s ease;
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(20px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ===========================
+   Selection
+=========================== */
+
+::selection{
+
+    background:#6366f1;
+
+    color:#fff;
+
+}

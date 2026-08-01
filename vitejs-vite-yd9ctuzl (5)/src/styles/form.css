@@ -1,0 +1,352 @@
+/* ==========================================
+   Expense Card
+========================================== */
+
+.expense-card{
+  width:100%;
+  margin:35px 0;
+
+  padding:30px 35px;
+
+  background:var(--surface);
+
+  border:1px solid var(--border);
+
+  border-radius:28px;
+
+  box-shadow:var(--shadow);
+
+  position:relative;
+
+  overflow:hidden;
+
+  transition:.35s;
+}
+
+.expense-card::before{
+
+content:"";
+
+position:absolute;
+
+top:0;
+left:0;
+
+width:100%;
+height:5px;
+
+background:linear-gradient(
+90deg,
+#4f46e5,
+#7c3aed,
+#06b6d4);
+
+}
+
+.expense-card:hover{
+
+transform:translateY(-6px);
+
+box-shadow:
+0 25px 55px rgba(79,70,229,.18);
+
+}
+
+/* ==========================================
+   Header
+========================================== */
+
+.expense-header{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin-bottom:30px;
+
+}
+
+.expense-title{
+
+display:flex;
+
+align-items:center;
+
+gap:18px;
+
+}
+
+.expense-logo{
+
+width:72px;
+
+height:72px;
+
+border-radius:22px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+color:white;
+
+background:linear-gradient(
+135deg,
+#4f46e5,
+#7c3aed);
+
+box-shadow:
+0 18px 35px rgba(79,70,229,.28);
+
+transition:.35s;
+
+}
+
+.expense-card:hover .expense-logo{
+
+transform:rotate(-8deg) scale(1.05);
+
+}
+
+.expense-title h2{
+
+font-size:2rem;
+
+margin-bottom:6px;
+
+color:var(--text);
+
+}
+
+.expense-title p{
+
+font-size:15px;
+
+color:var(--text-light);
+
+}
+
+/* ==========================================
+   Grid
+========================================== */
+
+.expense-grid{
+
+display:grid;
+
+grid-template-columns:repeat(2,1fr);
+
+gap:22px;
+
+}
+
+/* ==========================================
+   Form Group
+========================================== */
+
+.form-group{
+
+display:flex;
+
+flex-direction:column;
+
+}
+
+.form-group label{
+
+display:flex;
+
+align-items:center;
+
+gap:8px;
+
+margin-bottom:10px;
+
+font-size:14px;
+
+font-weight:700;
+
+color:var(--text);
+
+}
+
+/* ==========================================
+   Inputs
+========================================== */
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+
+width:100%;
+
+padding:18px 20px;
+
+border-radius:18px;
+
+border:1px solid var(--border);
+
+background:var(--surface-alt);
+
+font-size:15px;
+
+color:var(--text);
+
+outline:none;
+
+transition:.3s;
+
+}
+
+.form-group textarea{
+
+min-height:130px;
+
+resize:vertical;
+
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{
+
+border-color:#4f46e5;
+
+box-shadow:
+0 0 0 4px rgba(79,70,229,.12);
+
+}
+
+/* ==========================================
+   Full Width
+========================================== */
+
+.full-width{
+
+grid-column:1 / -1;
+
+}
+
+/* ==========================================
+   Footer
+========================================== */
+
+.expense-footer{
+
+display:flex;
+
+justify-content:center;
+
+margin-top:30px;
+
+}
+
+/* ==========================================
+   Button
+========================================== */
+
+.save-expense-btn{
+
+height:58px;
+
+padding:0 40px;
+
+border:none;
+
+border-radius:18px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+gap:10px;
+
+cursor:pointer;
+
+font-size:16px;
+
+font-weight:700;
+
+color:white;
+
+background:linear-gradient(
+135deg,
+#4f46e5,
+#6366f1);
+
+transition:.3s;
+
+min-width:240px;
+
+}
+
+.save-expense-btn:hover{
+
+transform:translateY(-3px);
+
+box-shadow:
+0 18px 35px rgba(79,70,229,.30);
+
+}
+
+/* ==========================================
+   Dark Mode
+========================================== */
+
+[data-theme="dark"] .expense-card{
+
+background:var(--surface);
+
+}
+
+[data-theme="dark"] .form-group input,
+[data-theme="dark"] .form-group select,
+[data-theme="dark"] .form-group textarea{
+
+background:var(--surface-alt);
+
+}
+
+/* ==========================================
+   Responsive
+========================================== */
+
+@media(max-width:768px){
+
+.expense-card{
+
+padding:24px;
+
+}
+
+.expense-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.expense-title{
+
+align-items:flex-start;
+
+}
+
+.expense-title h2{
+
+font-size:1.7rem;
+
+}
+
+.save-expense-btn{
+
+width:100%;
+
+}
+
+}

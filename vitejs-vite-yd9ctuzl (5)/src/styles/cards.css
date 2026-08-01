@@ -1,0 +1,25 @@
+.card {
+
+  background:#fff;
+  
+  border-radius:22px;
+  
+  border:1px solid #e8edf5;
+  
+  box-shadow:
+  
+  0 10px 30px rgba(15,23,42,.06);
+  
+  transition:.35s;
+  
+  overflow:hidden;
+  
+  }
+  
+  .card:hover{
+  
+  box-shadow:
+  
+  0 18px 42px rgba(15,23,42,.10);
+  
+  }
